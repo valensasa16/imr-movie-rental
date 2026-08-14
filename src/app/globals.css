@@ -1,0 +1,720 @@
+/* =========================================
+   IMR - Internet Movies Rental Company
+   Global Styles
+   ========================================= */
+
+/* ---------- General ---------- */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f7f5ef;
+  color: #181818;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+
+/* =========================================
+   NAVIGATION
+   ========================================= */
+
+.navbar {
+  background: #111111;
+  color: white;
+  padding: 18px 7%;
+}
+
+.navbar-container {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin: auto;
+  max-width: 1300px;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 30px;
+  letter-spacing: 4px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  color: white;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.nav-links a:hover {
+  opacity: 0.7;
+}
+
+
+/* =========================================
+   HERO SECTION
+   ========================================= */
+
+.hero {
+  align-items: center;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.88),
+      rgba(0, 0, 0, 0.45)
+    ),
+    linear-gradient(
+      135deg,
+      #171717,
+      #39342b
+    );
+
+  color: white;
+  display: flex;
+  min-height: 520px;
+  padding: 70px 8%;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(45px, 7vw, 82px);
+  font-weight: 400;
+  line-height: 0.98;
+}
+
+.hero-description {
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 30px 0;
+  max-width: 520px;
+  opacity: 0.85;
+}
+
+.hero-button {
+  background: #c5a568;
+  color: #111111;
+  display: inline-block;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  padding: 14px 25px;
+  text-decoration: none;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.hero-button:hover {
+  background: #b5965d;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+  transform: translateY(-2px);
+}
+
+
+/* =========================================
+   MOVIES SECTION
+   ========================================= */
+
+.movies-section {
+  margin: auto;
+  max-width: 1250px;
+  padding: 80px 7%;
+}
+
+.section-heading {
+  margin-bottom: 45px;
+  max-width: 620px;
+}
+
+.section-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 50px;
+  margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+  color: #666666;
+  line-height: 1.6;
+}
+
+
+/* =========================================
+   MOVIE GRID
+   ========================================= */
+
+.movie-grid {
+  display: grid;
+  gap: 28px;
+  grid-template-columns:
+    repeat(auto-fit, minmax(260px, 1fr));
+}
+
+
+/* =========================================
+   MOVIE CARDS
+   ========================================= */
+
+.movie-card {
+  background: white;
+  border: 1px solid #e1ded6;
+  display: flex;
+  flex-direction: column;
+  min-height: 330px;
+  padding: 32px;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.movie-card:hover {
+  border-color: #d0c8b8;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  transform: translateY(-4px);
+}
+
+.movie-year {
+  color: #9a7d48;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.movie-card h3 {
+  font-family: Georgia, serif;
+  font-size: 27px;
+  line-height: 1.2;
+  margin-bottom: 28px;
+}
+
+.actors-label {
+  color: #999999;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.actors {
+  color: #555555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+
+/* =========================================
+   MOVIE ACTION BUTTON AREA
+   ========================================= */
+
+.card-actions {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  margin-top: auto;
+  padding-top: 22px;
+}
+
+
+/* =========================================
+   BUTTONS
+   ========================================= */
+
+.primary-button,
+.secondary-button,
+.delete-button {
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  min-width: 110px;
+  padding: 13px 22px;
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+
+/* Add Movie / Save */
+
+.primary-button {
+  background: #b89960;
+  color: #111111;
+}
+
+.primary-button:hover {
+  background: #a88952;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.primary-button:active {
+  transform: translateY(0);
+}
+
+
+/* Edit / Cancel */
+
+.secondary-button {
+  background: #e8e3d8;
+  border: 1px solid #d3ccbd;
+  color: #222222;
+}
+
+.secondary-button:hover {
+  background: #dcd5c6;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transform: translateY(-2px);
+}
+
+.secondary-button:active {
+  transform: translateY(0);
+}
+
+
+/* Delete */
+
+.delete-button {
+  background: #222222;
+  color: #ffffff;
+}
+
+.delete-button:hover {
+  background: #3b3b3b;
+  box-shadow: 0 5px 14px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.delete-button:active {
+  transform: translateY(0);
+}
+
+
+/* =========================================
+   EDIT MOVIE INPUTS
+   ========================================= */
+
+.edit-label {
+  color: #555555;
+  display: block;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 7px;
+  text-transform: uppercase;
+}
+
+.edit-input {
+  background: #ffffff;
+  border: 1px solid #cac5ba;
+  border-radius: 3px;
+  margin-bottom: 17px;
+  padding: 12px;
+  width: 100%;
+}
+
+.edit-input:focus {
+  border-color: #927642;
+  box-shadow: 0 0 0 2px rgba(146, 118, 66, 0.1);
+  outline: none;
+}
+
+
+/* =========================================
+   ADD MOVIE FORM
+   ========================================= */
+
+.form-section {
+  background: #ebe7dc;
+  margin: 60px auto;
+  max-width: 1100px;
+  padding: 60px;
+}
+
+.form-section h2 {
+  font-family: Georgia, serif;
+  font-size: 42px;
+  margin-bottom: 35px;
+}
+
+.movie-form {
+  max-width: 650px;
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+.form-group label {
+  color: #333333;
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 9px;
+}
+
+.form-group input {
+  background: #ffffff;
+  border: 1px solid #cac5ba;
+  border-radius: 3px;
+  padding: 14px;
+  width: 100%;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.form-group input:focus {
+  border-color: #927642;
+  box-shadow: 0 0 0 2px rgba(146, 118, 66, 0.1);
+  outline: none;
+}
+
+.form-group input::placeholder {
+  color: #999999;
+}
+
+
+/* More space above Add Movie button */
+
+.movie-form .primary-button {
+  margin-top: 14px;
+  min-width: 160px;
+}
+
+
+/* =========================================
+   MESSAGES
+   ========================================= */
+
+.loading,
+.empty-message {
+  color: #666666;
+  padding: 60px 25px;
+  text-align: center;
+}
+
+.error-message {
+  color: #9d2929;
+  font-size: 14px;
+  margin: 15px auto;
+  max-width: 1100px;
+  text-align: center;
+}
+
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+.footer {
+  background: #111111;
+  color: #cccccc;
+  margin-top: 90px;
+  padding: 55px 7%;
+  text-align: center;
+}
+
+.footer h3 {
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.footer p {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+
+/* =========================================
+   TABLET
+   ========================================= */
+
+@media (max-width: 800px) {
+  .hero {
+    min-height: 470px;
+    padding: 60px 7%;
+  }
+
+  .movies-section {
+    padding: 65px 6%;
+  }
+
+  .form-section {
+    margin: 40px 6%;
+    padding: 45px;
+  }
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 650px) {
+  .navbar {
+    padding: 16px 5%;
+  }
+
+  .logo {
+    font-size: 25px;
+  }
+
+  .nav-links {
+    gap: 18px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 450px;
+    padding: 55px 6%;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .hero-description {
+    font-size: 16px;
+  }
+
+  .movies-section {
+    padding: 55px 6%;
+  }
+
+  .section-heading h2 {
+    font-size: 40px;
+  }
+
+  .movie-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .movie-card {
+    min-height: 300px;
+  }
+
+  .form-section {
+    margin: 35px 5%;
+    padding: 35px 25px;
+  }
+
+  .form-section h2 {
+    font-size: 36px;
+  }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+   ========================================= */
+
+@media (max-width: 500px) {
+  .card-actions {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .card-actions button {
+    width: 100%;
+  }
+
+  .movie-form .primary-button {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   AUTHENTICATION
+   ========================================= */
+
+.auth-section {
+  padding: 70px 7% 20px;
+}
+
+.auth-container {
+  background: #ffffff;
+  border: 1px solid #e1ded6;
+  margin: auto;
+  max-width: 550px;
+  padding: 45px;
+}
+
+.auth-container h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.auth-description {
+  color: #666666;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.auth-form {
+  width: 100%;
+}
+
+.auth-button {
+  margin-top: 5px;
+  min-width: 150px;
+}
+
+.auth-message {
+  background: #f2eee5;
+  color: #555555;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 18px;
+  padding: 12px;
+}
+
+.auth-switch {
+  background: transparent;
+  border: none;
+  color: #80673e;
+  cursor: pointer;
+  font-size: 13px;
+  margin-top: 25px;
+  padding: 0;
+  text-decoration: underline;
+}
+
+.auth-switch:hover {
+  color: #111111;
+}
+
+
+/* =========================================
+   ACCOUNT
+   ========================================= */
+
+.account-banner {
+  align-items: center;
+  background: #ebe7dc;
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  padding: 14px 7%;
+}
+
+.account-banner p {
+  font-size: 13px;
+}
+
+.role-badge {
+  background: #333333;
+  border-radius: 20px;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  padding: 7px 13px;
+  text-transform: uppercase;
+}
+
+.admin-badge {
+  background: #b89960;
+  color: #111111;
+}
+
+
+/* Navbar account controls */
+
+.user-info {
+  align-items: center;
+  color: #c5a568;
+  display: flex;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.logout-button {
+  background: transparent;
+  border: 1px solid #555555;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 12px;
+  padding: 8px 14px;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.logout-button:hover {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: #111111;
+}
+
+
+/* Authentication Mobile */
+
+@media (max-width: 650px) {
+  .auth-section {
+    padding: 40px 5%;
+  }
+
+  .auth-container {
+    padding: 30px 25px;
+  }
+
+  .account-banner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .user-info {
+    display: none;
+  }
+
+  .nav-links {
+    align-items: center;
+  }
+}
